@@ -1,0 +1,23 @@
+:root {
+  --night: #100d1b; --night-deep: #090711; --plum: #292039;
+  --rose: #d9a7b0; --rose-light: #f0cbd2; --gold: #e7c98d;
+  --cream: #fbf0ec; --muted: #c5b6c5;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--cream); background: radial-gradient(ellipse at 50% 42%, #30233c 0%, #191426 48%, var(--night-deep) 100%); font-family: Georgia, 'Times New Roman', serif; }
+.star-field { position: fixed; inset: 0; overflow: hidden; pointer-events: none; opacity: .7; background-image: radial-gradient(1.5px 1.5px at 8% 17%, #fff 50%, transparent 100%), radial-gradient(1px 1px at 28% 73%, #f8dce5 50%, transparent 100%), radial-gradient(2px 2px at 67% 22%, #e7c98d 50%, transparent 100%), radial-gradient(1px 1px at 87% 64%, #fff 50%, transparent 100%), radial-gradient(1.5px 1.5px at 48% 48%, #fff 50%, transparent 100%); background-size: 260px 230px; animation: starPulse 5s ease-in-out infinite alternate; }
+.ambient { position: fixed; width: 38vw; height: 38vw; min-width: 260px; min-height: 260px; border-radius: 50%; filter: blur(90px); opacity: .12; pointer-events: none; }
+.ambient-one { background: #c77f9a; top: 8%; left: -12%; }
+.ambient-two { background: #8d6aab; right: -15%; bottom: -15%; }
+.tiny-label { display: flex; justify-content: center; align-items: center; gap: 13px; color: var(--gold); font: 10px/1.5 Arial, sans-serif; letter-spacing: 3px; text-align: center; }
+.label-line { width: 25px; height: 1px; background: #e7c98d77; }
+.back-link { position: absolute; top: 30px; left: 5%; color: #cbbbc8; text-decoration: none; font: 12px Arial, sans-serif; letter-spacing: 1px; transition: color .2s; }
+.back-link:hover, .restart-link:hover { color: var(--gold); }
+.pill-button { display: inline-flex; align-items: center; gap: 22px; padding: 15px 22px 15px 27px; border: 1px solid #d9a7b0aa; border-radius: 50px; color: var(--cream); text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; font: 10px Arial, sans-serif; transition: .3s ease; }
+.pill-button b { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; background: #d9a7b0; color: #1a1422; font-size: 15px; font-weight: 400; }
+.pill-button:hover { background: var(--rose); color: var(--night); transform: translateY(-3px); box-shadow: 0 8px 35px #d9a7b044; }
+.pill-button:hover b { background: var(--night); color: var(--cream); }
+@keyframes starPulse { from { opacity: .35; } to { opacity: .85; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

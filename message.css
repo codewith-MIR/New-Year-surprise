@@ -1,0 +1,34 @@
+@import url('shared.css');
+.message-page { min-height: 100svh; padding: 75px 18px 55px; }
+.message-shell { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; animation: fadeUp 1.2s ease both; }
+.message-heading { text-align: center; margin: 20px 0 38px; }
+.message-heading h1 { margin: 23px 0 12px; font-size: clamp(38px, 7vw, 64px); line-height: 1.1; font-weight: 400; }
+.message-heading h1 em { color: var(--rose-light); font-weight: 400; }
+.message-heading p { color: var(--muted); font: 13px Arial, sans-serif; }
+.memory-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; margin: 0 0 38px; }
+.memory-card { min-width: 0; margin: 0; padding: 9px 9px 13px; border: 1px solid #d9a7b044; border-radius: 13px; background: #ffffff08; box-shadow: 0 12px 35px #0002; }
+.memory-card > p { margin: 12px 3px 0; color: #d7c7d1; font: 11px/1.5 Arial, sans-serif; text-align: center; }
+.memory-art { position: relative; display: grid; place-items: center; overflow: hidden; aspect-ratio: 4/4.6; border-radius: 7px; background: linear-gradient(155deg, #423047, #1b1b32 70%); }
+.memory-one .memory-art { background: linear-gradient(155deg, #46344a, #171a30 70%); }
+.moon { position: absolute; top: 18%; right: 20%; width: 43px; height: 43px; border-radius: 50%; background: #f0d8c2; box-shadow: 0 0 28px #f0d8c277; }
+.hill { position: absolute; bottom: -22%; width: 120%; height: 65%; border-radius: 50% 50% 0 0; }
+.hill-a { left: -25%; background: #5e425e; transform: rotate(-12deg); }
+.hill-b { right: -35%; background: #29243f; transform: rotate(12deg); }
+.art-caption { position: absolute; z-index: 2; bottom: 13%; color: #f6e6e6; font: italic 12px Georgia, serif; letter-spacing: 1px; }
+.memory-two .memory-art { background: radial-gradient(circle at 50% 45%, #735064, #30243d 70%); }
+.flower { color: #f0cbd2; font-size: 90px; text-shadow: 0 0 35px #e6aabb77; }
+.flower-caption { position: absolute; bottom: 18%; color: #f4d9dd; font: italic 13px Georgia, serif; }
+.memory-three .memory-art { background: linear-gradient(145deg, #403047, #171426); }
+.sparkle { position: absolute; top: 20%; color: var(--gold); font-size: 32px; }
+.big-number { color: var(--gold); font-size: clamp(32px, 5vw, 48px); letter-spacing: 4px; text-shadow: 0 0 25px #e7c98d55; }
+.letter-card { max-width: 700px; margin: 0 auto; padding: clamp(23px, 5vw, 42px); border: 1px solid #d9a7b055; border-radius: 15px; background: linear-gradient(135deg, #ffffff0d, #ffffff05); box-shadow: 0 20px 60px #0002; backdrop-filter: blur(9px); }
+.letter-decoration { color: var(--gold); font: 9px Arial, sans-serif; letter-spacing: 2px; text-align: center; }
+.letter-card h2 { margin: 30px 0 17px; color: var(--rose-light); font-size: 25px; font-weight: 400; }
+.letter-card p { color: #ded1d9; font: 14px/2 Arial, sans-serif; }
+.signature { margin-top: 27px; color: var(--rose-light); font-style: italic; text-align: right; }
+.signature span { display: block; margin-top: 7px; color: #bbaab9; font: 11px Arial, sans-serif; }
+.final-note { margin: 35px 0 22px; color: var(--gold); font-size: 16px; font-style: italic; text-align: center; }
+.final-note span { color: var(--rose); }
+.restart-link { display: block; margin: 0 auto; color: #bbaab9; text-align: center; text-decoration: none; font: 11px Arial, sans-serif; letter-spacing: .7px; }
+@media (max-width: 650px) { .memory-grid { grid-template-columns: 1fr 1fr; } .memory-card:last-child { grid-column: 1 / -1; max-width: 55%; justify-self: center; } }
+@media (max-width: 420px) { .memory-grid { gap: 10px; } .memory-card { padding: 6px; } .memory-card > p { font-size: 10px; } .letter-card p { font-size: 13px; } }

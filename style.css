@@ -1,0 +1,11 @@
+@import url('shared.css');
+.welcome-page { min-height: 100svh; overflow: hidden; display: grid; place-items: center; text-align: center; }
+.hero { position: relative; z-index: 1; width: min(92%, 760px); padding: 70px 0 50px; animation: fadeUp 1.4s ease both; }
+.intro { margin: 34px 0 18px; color: var(--rose-light); font-size: clamp(14px, 2vw, 17px); letter-spacing: .7px; }
+.hero h1 { margin: 0; font-size: clamp(48px, 9vw, 86px); line-height: 1.08; font-weight: 400; letter-spacing: -2px; text-shadow: 0 0 35px #d9a7b022; }
+.hero h1 em { color: var(--rose-light); font-weight: 400; }
+.heart { color: var(--rose); font-size: .45em; vertical-align: top; }
+.hero-copy { margin: 27px 0 35px; color: var(--muted); font: 13px/1.9 Arial, sans-serif; letter-spacing: .2px; }
+.bottom-note { margin-top: 75px; color: #98889d; font: 9px Arial, sans-serif; letter-spacing: 2.5px; }
+.tiny-star { color: var(--gold); padding: 0 8px; }
+@media (max-width: 520px) { .hero { padding-top: 85px; } .intro { margin-top: 28px; } .bottom-note { margin-top: 60px; font-size: 8px; } }

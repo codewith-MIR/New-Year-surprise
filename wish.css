@@ -1,0 +1,14 @@
+@import url('shared.css');
+.wish-page { min-height: 100svh; display: grid; place-items: center; overflow: hidden; text-align: center; }
+.wish-shell { position: relative; z-index: 2; width: min(92%, 760px); padding: 80px 0 55px; animation: fadeUp 1.4s ease both; }
+.wish-kicker { margin: 35px 0 12px; color: var(--rose-light); font-size: 15px; letter-spacing: 1px; }
+.wish-shell h1 { margin: 0; font-size: clamp(55px, 11vw, 100px); line-height: .95; font-weight: 400; letter-spacing: -3px; }
+.wish-shell h1 em { color: var(--rose-light); font-weight: 400; }
+.year { display: inline-block; margin-top: 14px; color: var(--gold); font-size: .65em; letter-spacing: 5px; text-shadow: 0 0 35px #e7c98d66; }
+.wish-shell .heart { color: var(--rose); font-size: .45em; }
+.ornament { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 28px 0; color: var(--gold); font-size: 13px; }
+.ornament span { width: 50px; height: 1px; background: #e7c98d66; }
+.wish-copy { max-width: 570px; margin: 0 auto; color: #d4c6d0; font: 14px/2 Arial, sans-serif; }
+.wish-signoff { margin: 23px 0 32px; color: var(--rose-light); font-style: italic; font-size: 16px; }
+.wish-signoff span { color: var(--rose); }
+#fireworks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; opacity: .7; }
